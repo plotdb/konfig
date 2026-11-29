@@ -1,5 +1,9 @@
 # Change Logs
 
+## v4.12.3
+
+ - fix bug: `quantity` widget `set` threw `Cannot read properties of undefined (reading 'units')` when neither the value nor the default parses ( e.g. default `""` ): it read `@_meta` from the interface object instead of the block. also fall back to the first unit's name ( not the unit object ).
+
 ## v4.12.2
 
  - move `i18next` and `i18next-browser-languagedetector` to `devDependencies`: only the demo site ( `web/` ) uses them, `dist/` doesn't.
