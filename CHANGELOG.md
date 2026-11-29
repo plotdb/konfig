@@ -1,5 +1,9 @@
 # Change Logs
 
+## v4.12.4
+
+ - fix bug: 4.12.3 fixed the `quantity` widget file but not its copy bundled in `index.js` ( packed from `web/static/block`, which wasn't rebuilt ).
+
 ## v4.12.3
 
  - fix bug: `quantity` widget `set` threw `Cannot read properties of undefined (reading 'units')` when neither the value nor the default parses ( e.g. default `""` ): it read `@_meta` from the interface object instead of the block. also fall back to the first unit's name ( not the unit object ).
